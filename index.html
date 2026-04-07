@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Darshan Nimbalkar Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>Darshan Nimbalkar</h2>
+</nav>
+
+<section class="hero">
+    <h1>Darshan Nimbalkar</h1>
+    <p>Student | Tech Enthusiast</p>
+</section>
+
+<section class="cards">
+
+    <div class="card" onclick="toggle(this)">
+        <h3>About Me</h3>
+        <p class="hidden">
+            I am a passionate student interested in technology and development.
+            I enjoy solving problems and learning new skills.
+        </p>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+        <h3>Education</h3>
+        <p class="hidden">
+            12th Pass (HSC) - 2024-25 <br>
+            10th Pass (SSC) - 2022-23
+        </p>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+        <h3>Skills</h3>
+        <p class="hidden">
+            C, HTML, Python, SQL <br>
+            Data Structures <br><br>
+            Problem Solving, Teamwork, Leadership
+        </p>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+        <h3>Project</h3>
+        <p class="hidden">
+            Digital Library - A Python-based app for notes, PYQs, and study materials.
+        </p>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+        <h3>Scores</h3>
+        <p class="hidden">
+            CET: 91.50 Percentile <br>
+            JEE: 88.96 Percentile
+        </p>
+    </div>
+
+    <div class="card" onclick="toggle(this)">
+        <h3>Contact</h3>
+        <p class="hidden">
+            📧 darshannimbalkar77@gmail.com <br>
+            📍 Barshi, Solapur
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Darshan Nimbalkar</p>
+</footer>
+
+<script>
+function toggle(card){
+    let p = card.querySelector("p");
+    p.classList.toggle("hidden");
+}
+</script>
+
+</body>
+</html>
